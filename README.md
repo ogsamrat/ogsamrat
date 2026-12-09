@@ -38,5 +38,5 @@
 ### `./activity`
 
 <p align="center">
-  <img width="100%" src="./assets/activity-20261208-e545c161d3e2.svg" alt="Samrat's GitHub contribution graph" />
+  <img width="100%" src="./assets/activity-20261209-dd84ba95797a.svg" alt="Samrat's GitHub contribution graph" />
 </p>
